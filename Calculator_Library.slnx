@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Calculator_Interface/Calculator_Interface.csproj" Id="ed887190-3f1f-4cf8-b39d-637928ae0d20" />
+  <Project Path="Calculator_Library/Calculator_Library.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>

@@ -1,0 +1,11 @@
+D:\Programming\C#\Calculator_Library\Calculator_Library\bin\Debug\net9.0\Calculator_Library.deps.json
+D:\Programming\C#\Calculator_Library\Calculator_Library\bin\Debug\net9.0\Calculator_Library.dll
+D:\Programming\C#\Calculator_Library\Calculator_Library\bin\Debug\net9.0\Calculator_Library.pdb
+D:\Programming\C#\Calculator_Library\Calculator_Library\obj\Debug\net9.0\Calculator_Library.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\C#\Calculator_Library\Calculator_Library\obj\Debug\net9.0\Calculator_Library.AssemblyInfoInputs.cache
+D:\Programming\C#\Calculator_Library\Calculator_Library\obj\Debug\net9.0\Calculator_Library.AssemblyInfo.cs
+D:\Programming\C#\Calculator_Library\Calculator_Library\obj\Debug\net9.0\Calculator_Library.csproj.CoreCompileInputs.cache
+D:\Programming\C#\Calculator_Library\Calculator_Library\obj\Debug\net9.0\Calculator_Library.dll
+D:\Programming\C#\Calculator_Library\Calculator_Library\obj\Debug\net9.0\refint\Calculator_Library.dll
+D:\Programming\C#\Calculator_Library\Calculator_Library\obj\Debug\net9.0\Calculator_Library.pdb
+D:\Programming\C#\Calculator_Library\Calculator_Library\obj\Debug\net9.0\ref\Calculator_Library.dll

@@ -1,0 +1,114 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Calculator_Interface.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Calculator_Interface.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Calculator_Interface">
+
+    <Window.Styles>
+        <Style Selector="Button.Standart">
+            <Setter Property="Height" Value="50"/>
+            <Setter Property="Width" Value="50"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="30"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+        <Style Selector="Button.Text">
+            <Setter Property="Height" Value="50"/>
+            <Setter Property="Width" Value="50"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+    </Window.Styles>
+    <StackPanel Orientation="Horizontal"
+    VerticalAlignment="Center" HorizontalAlignment="Center">
+        <StackPanel>
+            <TextBox Text="{Binding Bar}" IsEnabled="False"/>
+	    	<StackPanel Orientation="Horizontal">
+                <Button Content="1" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="1"/>
+                <Button Content="2" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="2"/>
+                <Button Content="3" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="3"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal">
+                <Button Content="4" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="4"/>
+                <Button Content="5" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="5"/>
+                <Button Content="6" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="6"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal">
+                <Button Content="7" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="7"/>
+                <Button Content="8" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="8"/>
+                <Button Content="9" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="9"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="=" Classes="Standart" 
+                        Command="{Binding ResultCommand}"
+                        IsEnabled="{Binding BlockerResult}"/>
+                <Button Content="." Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter=","/>
+                <Button Content="0" Classes="Standart"
+                        Command="{Binding NumberPanelCommand}"
+                        CommandParameter="0"/>
+            </StackPanel>
+            <TextBlock Text="{Binding ResultBar}"/>
+        </StackPanel>
+        <StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,32,0,0">
+                <Button Content="+" Classes="Standart" IsEnabled="{Binding Blocker}"
+                        CommandParameter="+" Command="{Binding CommandCommand}"/>
+                <Button Content="-" Classes="Standart" IsEnabled="{Binding Blocker}"
+                        CommandParameter="-" Command="{Binding CommandCommand}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="*" Classes="Standart" IsEnabled="{Binding Blocker}"
+                        CommandParameter="*" Command="{Binding CommandCommand}"/>
+                <Button Content="/" Classes="Standart" IsEnabled="{Binding Blocker}"
+                        CommandParameter="/" Command="{Binding CommandCommand}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="SIN" Classes="Text" IsEnabled="{Binding Blocker}"
+                        CommandParameter="SIN" Command="{Binding CommandCommand}"/>
+                <Button Content="CTG" Classes="Text" IsEnabled="{Binding Blocker}"
+                        CommandParameter="CTG" Command="{Binding CommandCommand}"/>
+                                <Button Content="\|" Classes="Standart" IsEnabled="{Binding Blocker}"
+                        CommandParameter="\|" Command="{Binding CommandCommand}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="%" Classes="Standart" IsEnabled="{Binding Blocker}"
+                        CommandParameter="%" Command="{Binding CommandCommand}"/>
+                <Button Content="LOG" Classes="Text" IsEnabled="{Binding Blocker}"
+                        CommandParameter="LOG" Command="{Binding CommandCommand}"/>
+                <Button Content="^" Classes="Standart" IsEnabled="{Binding Blocker}"
+                        CommandParameter="^" Command="{Binding CommandCommand}"/>
+            </StackPanel>
+        </StackPanel>
+
+    </StackPanel>
+</Window>
